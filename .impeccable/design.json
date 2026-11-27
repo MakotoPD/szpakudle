@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T11:04:17.922112+00:00",
+  "title": "Design System: Szpakudle",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Matowa Czerń",
+        "canonical": "#0b0b0c",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(25% 0.002 286)",
+          "oklch(36% 0.002 286)",
+          "oklch(48% 0.002 286)",
+          "oklch(60% 0.002 286)",
+          "oklch(72% 0.002 286)",
+          "oklch(84% 0.002 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Tablica",
+        "canonical": "#121214",
+        "tonalRamp": [
+          "oklch(15% 0.002 286)",
+          "oklch(25% 0.004 286)",
+          "oklch(36% 0.004 286)",
+          "oklch(48% 0.004 286)",
+          "oklch(60% 0.004 286)",
+          "oklch(72% 0.004 286)",
+          "oklch(84% 0.004 286)",
+          "oklch(95% 0.002 286)"
+        ]
+      },
+      "row": {
+        "role": "neutral",
+        "displayName": "Wiersz",
+        "canonical": "#1a1a1d",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(25% 0.005 286)",
+          "oklch(36% 0.006 286)",
+          "oklch(48% 0.006 286)",
+          "oklch(60% 0.006 286)",
+          "oklch(72% 0.006 286)",
+          "oklch(84% 0.005 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Pusta Taśma",
+        "canonical": "#26262b",
+        "tonalRamp": [
+          "oklch(15% 0.006 286)",
+          "oklch(25% 0.008 286)",
+          "oklch(36% 0.009 286)",
+          "oklch(48% 0.009 286)",
+          "oklch(60% 0.009 286)",
+          "oklch(72% 0.009 286)",
+          "oklch(84% 0.008 286)",
+          "oklch(95% 0.006 286)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Linia",
+        "canonical": "#2a2a2f",
+        "tonalRamp": [
+          "oklch(15% 0.005 286)",
+          "oklch(25% 0.008 286)",
+          "oklch(36% 0.009 286)",
+          "oklch(48% 0.009 286)",
+          "oklch(60% 0.009 286)",
+          "oklch(72% 0.009 286)",
+          "oklch(84% 0.008 286)",
+          "oklch(95% 0.005 286)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Atrament",
+        "canonical": "#f4f1f6",
+        "tonalRamp": [
+          "oklch(15% 0.004 312)",
+          "oklch(25% 0.006 312)",
+          "oklch(36% 0.007 312)",
+          "oklch(48% 0.007 312)",
+          "oklch(60% 0.007 312)",
+          "oklch(72% 0.007 312)",
+          "oklch(84% 0.007 312)",
+          "oklch(95% 0.004 312)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Atrament 2",
+        "canonical": "#c9c3d1",
+        "tonalRamp": [
+          "oklch(15% 0.012 305)",
+          "oklch(25% 0.018 305)",
+          "oklch(36% 0.02 305)",
+          "oklch(48% 0.02 305)",
+          "oklch(60% 0.02 305)",
+          "oklch(72% 0.02 305)",
+          "oklch(84% 0.018 305)",
+          "oklch(95% 0.012 305)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Atrament 3",
+        "canonical": "#9a93a3",
+        "tonalRamp": [
+          "oklch(15% 0.015 305)",
+          "oklch(25% 0.021 305)",
+          "oklch(36% 0.025 305)",
+          "oklch(48% 0.025 305)",
+          "oklch(60% 0.025 305)",
+          "oklch(72% 0.025 305)",
+          "oklch(84% 0.022 305)",
+          "oklch(95% 0.015 305)"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Biały Obrys",
+        "canonical": "#f4f1f6",
+        "tonalRamp": [
+          "oklch(15% 0.004 312)",
+          "oklch(25% 0.006 312)",
+          "oklch(36% 0.007 312)",
+          "oklch(48% 0.007 312)",
+          "oklch(60% 0.007 312)",
+          "oklch(72% 0.007 312)",
+          "oklch(84% 0.007 312)",
+          "oklch(95% 0.004 312)"
+        ]
+      },
+      "pink": {
+        "role": "primary",
+        "displayName": "Vlepka Róż",
+        "canonical": "#ff1a8c",
+        "tonalRamp": [
+          "oklch(15% 0.09 359)",
+          "oklch(25% 0.131 359)",
+          "oklch(36% 0.15 359)",
+          "oklch(48% 0.15 359)",
+          "oklch(60% 0.15 359)",
+          "oklch(72% 0.15 359)",
+          "oklch(84% 0.134 359)",
+          "oklch(95% 0.09 359)"
+        ]
+      },
+      "pink-hover": {
+        "role": "primary",
+        "displayName": "Vlepka Róż (hover)",
+        "canonical": "#ff4ba3",
+        "tonalRamp": [
+          "oklch(15% 0.09 355)",
+          "oklch(25% 0.131 355)",
+          "oklch(36% 0.15 355)",
+          "oklch(48% 0.15 355)",
+          "oklch(60% 0.15 355)",
+          "oklch(72% 0.15 355)",
+          "oklch(84% 0.134 355)",
+          "oklch(95% 0.09 355)"
+        ]
+      },
+      "pink-press": {
+        "role": "primary",
+        "displayName": "Vlepka Róż (wciśnięcie)",
+        "canonical": "#e0007a",
+        "tonalRamp": [
+          "oklch(15% 0.09 359)",
+          "oklch(25% 0.131 359)",
+          "oklch(36% 0.15 359)",
+          "oklch(48% 0.15 359)",
+          "oklch(60% 0.15 359)",
+          "oklch(72% 0.15 359)",
+          "oklch(84% 0.134 359)",
+          "oklch(95% 0.09 359)"
+        ]
+      },
+      "tape-pink": {
+        "role": "primary",
+        "displayName": "Matowa Taśma",
+        "canonical": "#c8136f",
+        "tonalRamp": [
+          "oklch(15% 0.09 358)",
+          "oklch(25% 0.131 358)",
+          "oklch(36% 0.15 358)",
+          "oklch(48% 0.15 358)",
+          "oklch(60% 0.15 358)",
+          "oklch(72% 0.15 358)",
+          "oklch(84% 0.134 358)",
+          "oklch(95% 0.09 358)"
+        ]
+      },
+      "violet": {
+        "role": "secondary",
+        "displayName": "Fiolet Kodu",
+        "canonical": "#8b3dff",
+        "tonalRamp": [
+          "oklch(15% 0.09 295)",
+          "oklch(25% 0.131 295)",
+          "oklch(36% 0.15 295)",
+          "oklch(48% 0.15 295)",
+          "oklch(60% 0.15 295)",
+          "oklch(72% 0.15 295)",
+          "oklch(84% 0.134 295)",
+          "oklch(95% 0.09 295)"
+        ]
+      },
+      "lilac": {
+        "role": "tertiary",
+        "displayName": "Lila",
+        "canonical": "#b89cff",
+        "tonalRamp": [
+          "oklch(15% 0.085 296)",
+          "oklch(25% 0.123 296)",
+          "oklch(36% 0.141 296)",
+          "oklch(48% 0.141 296)",
+          "oklch(60% 0.141 296)",
+          "oklch(72% 0.141 296)",
+          "oklch(84% 0.126 296)",
+          "oklch(95% 0.085 296)"
+        ]
+      },
+      "grey": {
+        "role": "neutral",
+        "displayName": "Szarość Pudła",
+        "canonical": "#a9a3b1",
+        "tonalRamp": [
+          "oklch(15% 0.013 305)",
+          "oklch(25% 0.018 305)",
+          "oklch(36% 0.021 305)",
+          "oklch(48% 0.021 305)",
+          "oklch(60% 0.021 305)",
+          "oklch(72% 0.021 305)",
+          "oklch(84% 0.019 305)",
+          "oklch(95% 0.013 305)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Wordmark-naklejka w hero; tytuły stron w mniejszej skali."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Kod dnia, werdykt, nagłówek obok Play, nagłówki sekcji i pustych stanów."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Przełącznik trybu, etykiety tablic."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Pieczątki wyników prób."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Tekst interfejsu, pola, opisy."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Metadane i opisy pod nagłówkami."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Etykiety sekund, wiersze wykresu, podpisy, stopka; liczby tabelaryczne."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sticker-edge",
+        "value": "drop-shadow(2px 0 0 #f4f1f6) drop-shadow(-2px 0 0 #f4f1f6) drop-shadow(0 2px 0 #f4f1f6) drop-shadow(0 -2px 0 #f4f1f6) drop-shadow(0 6px 8px rgb(0 0 0 / .7))",
+        "purpose": "Biały wycinany obrys i cień każdej naklejki (filter)."
+      },
+      {
+        "name": "play-edge",
+        "value": "drop-shadow(2.5px 0 0 #f4f1f6) drop-shadow(-2.5px 0 0 #f4f1f6) drop-shadow(0 2.5px 0 #f4f1f6) drop-shadow(0 -2.5px 0 #f4f1f6) drop-shadow(0 8px 10px rgb(0 0 0 / .7))",
+        "purpose": "Grubsza krawędź okrągłej naklejki Play."
+      },
+      {
+        "name": "dropdown",
+        "value": "0 18px 40px -8px rgb(8 2 20 / .8)",
+        "purpose": "Lista wyników wyszukiwania nad polem."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Jedyne wygładzenie: Play, slap, rise."
+      },
+      {
+        "name": "slap",
+        "value": "0.45s: scale(1.5) rotate(-14deg), opacity 0 → scale(.96) rotate(var(--rot)) → scale(1)",
+        "purpose": "Ruch-podpis: pieczątka wyniku spada na tablicę i osiada."
+      },
+      {
+        "name": "rise",
+        "value": "0.5s: translateY(12px), opacity 0 → 0",
+        "purpose": "Wjazd karty odpowiedzi."
+      },
+      {
+        "name": "play-press",
+        "value": "0.2s: hover rotate(-4deg) scale(1.03); active scale(.95)",
+        "purpose": "Reakcja naklejki Play."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none",
+        "purpose": "Wszystkie animacje wyłączone przy prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "480px"
+      },
+      {
+        "name": "game",
+        "value": "600px"
+      },
+      {
+        "name": "home",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Przycisk główny",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Jedyna różowa akcja na ekranie.",
+      "html": "<button class=\"ds-btn\">Zaloguj przez Discord</button>",
+      "css": ".ds-btn { height: 48px; padding: 0 18px; border-radius: 8px; border: 0; background: #ff1a8c; color: #0b0b0c; font-family: Archivo, system-ui, sans-serif; font-weight: 800; letter-spacing: .02em; cursor: pointer; } .ds-btn:hover { background: #ff4ba3; } .ds-btn:active { background: #e0007a; } .ds-btn:focus-visible { outline: 2px solid #ff1a8c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Przycisk ghost",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Akcja drugorzędna: obrys atramentu na czerni.",
+      "html": "<button class=\"ds-btn-ghost\">Pomiń <small>+0,8 s</small></button>",
+      "css": ".ds-btn-ghost { height: 48px; padding: 0 18px; border-radius: 8px; border: 0; background: transparent; color: #f4f1f6; box-shadow: inset 0 0 0 1.5px #f4f1f6; font-family: Archivo, system-ui, sans-serif; font-weight: 800; letter-spacing: .02em; cursor: pointer; } .ds-btn-ghost small { font-weight: 500; color: #c9c3d1; margin-left: 8px; } .ds-btn-ghost:hover { background: rgb(244 241 246 / .08); } .ds-btn-ghost:focus-visible { outline: 2px solid #ff1a8c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Naklejka Play",
+      "kind": "custom",
+      "refersTo": "play-sticker",
+      "description": "Okrągła różowa naklejka odtwarzania z białą krawędzią.",
+      "html": "<button class=\"ds-play\" aria-label=\"Posłuchaj\"><svg viewBox=\"0 0 24 24\" width=\"28\" height=\"28\"><path d=\"M7 4l13 8-13 8z\"/></svg></button>",
+      "css": ".ds-play { width: 84px; height: 84px; border-radius: 50%; border: 0; background: #ff1a8c; display: grid; place-items: center; cursor: pointer; transition: transform .2s cubic-bezier(.16,1,.3,1); filter: drop-shadow(2.5px 0 0 #f4f1f6) drop-shadow(-2.5px 0 0 #f4f1f6) drop-shadow(0 2.5px 0 #f4f1f6) drop-shadow(0 -2.5px 0 #f4f1f6) drop-shadow(0 8px 10px rgb(0 0 0 / .7)); } .ds-play svg { fill: #0b0b0c; } .ds-play:hover { transform: rotate(-4deg) scale(1.03); } .ds-play:active { transform: scale(.95); } .ds-play:focus-visible { outline: 2px solid #ff1a8c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Pieczątki wyników",
+      "kind": "chip",
+      "refersTo": "stamp-hit",
+      "description": "Naklejki wyników prób: trafione, dobry album, pudło, pominięto.",
+      "html": "<div class=\"ds-stamps\"><span class=\"ds-stamp ok\" style=\"--r:-3deg\">Trafione</span><span class=\"ds-stamp album\" style=\"--r:2.5deg\">Dobry album</span><span class=\"ds-stamp bad\" style=\"--r:-1.5deg\">Pudło</span><span class=\"ds-stamp skip\" style=\"--r:3deg\">Pominięto</span></div>",
+      "css": ".ds-stamps { display: flex; gap: 14px; flex-wrap: wrap; padding: 12px; background: #121214; } .ds-stamp { padding: 3px 8px 1px; border-radius: 3px; font-family: var(--display, 'Big Shoulders Display', Impact, sans-serif); font-weight: 900; text-transform: uppercase; font-size: .9375rem; letter-spacing: .04em; line-height: 1.2; color: #0b0b0c; transform: rotate(var(--r)); filter: drop-shadow(2px 0 0 var(--edge, #f4f1f6)) drop-shadow(-2px 0 0 var(--edge, #f4f1f6)) drop-shadow(0 2px 0 var(--edge, #f4f1f6)) drop-shadow(0 -2px 0 var(--edge, #f4f1f6)) drop-shadow(0 6px 8px rgb(0 0 0 / .7)); } .ds-stamp.ok { background: #ff1a8c; } .ds-stamp.album { background: #8b3dff; color: #f4f1f6; } .ds-stamp.bad { background: #a9a3b1; } .ds-stamp.skip { background: #0b0b0c; color: #c9c3d1; }"
+    },
+    {
+      "name": "Kod dnia",
+      "kind": "custom",
+      "refersTo": "code-sticker",
+      "description": "Fioletowa naklejka SZPK-### między strzałkami dnia.",
+      "html": "<span class=\"ds-code\">SZPK-007</span>",
+      "css": ".ds-code { display: inline-block; font-family: var(--display, 'Big Shoulders Display', Impact, sans-serif); font-weight: 900; text-transform: uppercase; font-size: 1.75rem; line-height: 1; letter-spacing: .03em; background: #8b3dff; color: #f4f1f6; padding: 6px 14px 3px; transform: rotate(1.5deg); filter: drop-shadow(2px 0 0 var(--edge, #f4f1f6)) drop-shadow(-2px 0 0 var(--edge, #f4f1f6)) drop-shadow(0 2px 0 var(--edge, #f4f1f6)) drop-shadow(0 -2px 0 var(--edge, #f4f1f6)) drop-shadow(0 6px 8px rgb(0 0 0 / .7)); }"
+    },
+    {
+      "name": "Tablica z osią taśmy",
+      "kind": "card",
+      "refersTo": "board",
+      "description": "Płaska tablica z osią matowej różowej taśmy; bieżący krok w białym obrysie.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-tape\"><i class=\"o\" style=\"flex:1\"></i><i class=\"o cur\" style=\"flex:2\"></i><i style=\"flex:3\"></i><i style=\"flex:5\"></i><i style=\"flex:10\"></i><i style=\"flex:10\"></i></div></div>",
+      "css": ".ds-board { width: 320px; background: #121214; border: 1px solid #2a2a2f; border-radius: 10px; padding: 14px; } .ds-tape { display: flex; gap: 4px; } .ds-tape i { position: relative; height: 16px; min-width: 7px; } .ds-tape i::before { content: ''; position: absolute; inset: 0; background: #26262b; } .ds-tape i.o::before { background: #c8136f; clip-path: polygon(0 6%, 100% 0, 99% 94%, 1% 100%); } .ds-tape i.cur { outline: 2px solid #f4f1f6; outline-offset: 2px; }"
+    },
+    {
+      "name": "Pole wyszukiwania",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Pole tytułu z obrysem atramentu i różowym focusem.",
+      "html": "<input class=\"ds-input\" placeholder=\"Tytuł albo album...\">",
+      "css": ".ds-input { width: 280px; height: 48px; padding: 0 14px; border-radius: 8px; border: 1.5px solid #f4f1f6; background: #0b0b0c; color: #f4f1f6; font: 400 1rem Archivo, system-ui, sans-serif; caret-color: #ff1a8c; } .ds-input::placeholder { color: #9a93a3; } .ds-input:focus-visible { outline: 2px solid #ff1a8c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Nawigacja",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Wordmark-naklejka, linki z różowym podkreśleniem aktywnego, ghost Zaloguj.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-word\">Szpakudle</span><a class=\"on\" href=\"#\">Graj</a><a href=\"#\">Ranking</a><button>Zaloguj</button></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 6px; height: 68px; font-family: Archivo, system-ui, sans-serif; } .ds-word { font-family: var(--display, 'Big Shoulders Display', Impact, sans-serif); font-weight: 900; text-transform: uppercase; font-size: 1.5rem; line-height: 1; letter-spacing: .02em; background: #ff1a8c; color: #0b0b0c; padding: 4px 9px 2px; transform: rotate(-2.5deg); margin-right: auto; filter: drop-shadow(2px 0 0 var(--edge, #f4f1f6)) drop-shadow(-2px 0 0 var(--edge, #f4f1f6)) drop-shadow(0 2px 0 var(--edge, #f4f1f6)) drop-shadow(0 -2px 0 var(--edge, #f4f1f6)) drop-shadow(0 6px 8px rgb(0 0 0 / .7)); } .ds-nav a { height: 40px; display: flex; align-items: center; padding: 0 10px; text-decoration: none; font-weight: 700; font-size: .9375rem; color: #c9c3d1; } .ds-nav a:hover { color: #f4f1f6; } .ds-nav a.on { color: #f4f1f6; box-shadow: inset 0 -2px 0 #ff1a8c; } .ds-nav button { height: 40px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: #f4f1f6; box-shadow: inset 0 0 0 1.5px #f4f1f6; font: 800 .875rem Archivo, system-ui, sans-serif; cursor: pointer; } .ds-nav a:focus-visible, .ds-nav button:focus-visible { outline: 2px solid #ff1a8c; outline-offset: 3px; }"
+    },
+    {
+      "name": "Podium",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Pedestały-naklejki: róż 1., fiolet 2., lila 3.",
+      "html": "<div class=\"ds-pod\"><div class=\"p2\">2</div><div class=\"p1\">1</div><div class=\"p3\">3</div></div>",
+      "css": ".ds-pod { display: grid; grid-template-columns: repeat(3, 80px); gap: 12px; align-items: end; } .ds-pod div { border-radius: 4px; display: grid; place-items: start center; padding-top: 8px; font-family: var(--display, 'Big Shoulders Display', Impact, sans-serif); font-weight: 900; text-transform: uppercase; font-size: 2.25rem; line-height: 1; color: #0b0b0c; } .ds-pod .p1 { height: 110px; background: #ff1a8c; transform: rotate(-1.5deg); } .ds-pod .p2 { height: 78px; background: #8b3dff; color: #f4f1f6; transform: rotate(2deg); } .ds-pod .p3 { height: 56px; background: #b89cff; transform: rotate(-2.5deg); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Vlepki",
+    "overview": "Gra to czarna skrzynka na osiedlu oklejona vlepkami. Wszystko, co ma znaczenie (logo, wordmark, kod dnia, akcja Play, aktywny tryb, wynik każdej próby, podium), jest wycinaną winylową naklejką: płaski kolor, biały obrys 2 px, miękki cień pod spodem i lekki obrót. Wszystko, co jest tylko interfejsem (wiersze prób, wykres, wyszukiwarka, linki), leży płasko na matowych tablicach i nie udaje naklejki.\n\nTło to matowa czarna farba z ziarnem w dwóch skalach i ledwie widocznym różowym pyłem, nie płaska czerń. Na nim leżą prostokątne tablice z 1-pikselową linią; na tablicach naklejamy wyniki. Gęstość jest wysoka jak w konsoli: jedna kolumna około 452 px w grze, dwie tablice obok siebie na stronie głównej. System odrzuca domyślny „ciemny Heardle”: płaską czerń, zaokrąglone karty z jednym akcentem i ikony-glify.\n\nKolorystykę przypina marka: czarne tło, różowy kanciasty pająk (własny rysunek SVG) i akcenty róż + fiolet. Pająk ma na odwłoku znak stanu rundy narysowany ścieżką SVG: ▶ w trakcie, ✓ po trafieniu, ✕ po przegranej.",
+    "keyCharacteristics": [
+      "Matowa, ziarnista czerń jako ziemia; tablice jako jedyna warstwa pod treścią.",
+      "Naklejka = biały obrys 2 px + cień + obrót od -3° do 2,5°. Obrót mają tylko naklejki.",
+      "Róż to akcja i trafienie, fiolet to kod dnia i trafiony album, lila to trzecie miejsce, szarość to pudło.",
+      "Big Shoulders Display 900 wersalikami na naklejkach i nagłówkach, Archivo we wszystkim, co się czyta.",
+      "Oś czasu to paski matowej różowej taśmy z krzywo uciętymi końcami.",
+      "Ruch-podpis: wynik próby spada na tablicę z obrotem i osiada („slap”)."
+    ],
+    "rules": [
+      {
+        "name": "The Kolor Mówi Wynik Rule",
+        "body": "Kolory naklejek są przypisane do znaczeń i nie zmieniają ról: róż = trafione i akcja, fiolet = dobry album i kod dnia, szarość = pudło, czarna z obrysem = pominięto. Nowy ekran nie przemalowuje wyniku na inny kolor.",
+        "section": "colors"
+      },
+      {
+        "name": "The Jeden Róż Akcji Rule",
+        "body": "Na ekranie jest jedna różowa akcja główna (Play albo przycisk główny). Druga akcja jest ghostem z obrysem.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wersaliki Tylko Na Naklejce Rule",
+        "body": "Big Shoulders pojawia się wersalikami na naklejkach, nagłówkach i liczbach-trofeach; tekst do czytania (tytuły utworów, opisy, linki) jest w Archivo zwykłą wielkością liter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Liczby Stoją Równo Rule",
+        "body": "Każda liczba w interfejsie (sekundy, punkty, liczniki) ma `font-variant-numeric: tabular-nums`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Obrót Tylko Dla Naklejek Rule",
+        "body": "Obrót (-3° do 2,5°, pająk -8°) dostaje tylko element z białym obrysem albo naklejka-blok (wordmark, kod, pedestały, kroki zasad, okładka). Tablice, wiersze, pola i przyciski interfejsu stoją prosto.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Płaska Tablica Rule",
+        "body": "Tablica nie ma cienia ani gradientu; jej granicą jest linia 1 px. Głębię niosą tylko naklejki.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do kłaść treść na tablicach (board, linia 1 px, 10 px) na ziarnistej czerni, nigdy na gołej płaskiej czerni.",
+      "Do robić każdą naklejkę z białym obrysem 2 px, cieniem 0 6px 8px rgb(0 0 0 / .7) i obrotem w zakresie -3° do 2,5°.",
+      "Do trzymać stałe kolory wyników: TRAFIONE róż, DOBRY ALBUM fiolet, PUDŁO szarość, POMINIĘTO czarna z obrysem.",
+      "Do pisać nagłówki i napisy na naklejkach w Big Shoulders 900 wersalikami, a tekst do czytania w Archivo.",
+      "Do rysować pająka i znaki stanu (▶, ✓, ✕) jako ścieżki SVG w różu i czerni.",
+      "Do wyłączać animacje slap i rise przy prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't obracać tablic, wierszy, pól ani przycisków interfejsu; obrót należy tylko do naklejek.",
+      "Don't zaokrąglać naklejek w kafelki; naklejka jest ostrym prostokątem (do 3 px) albo kołem.",
+      "Don't dodawać trzeciego akcentu spoza palety róż, fiolet, lila, szarość.",
+      "Don't stawiać dwóch różowych akcji obok siebie; druga akcja jest ghostem.",
+      "Don't wracać do płaskiej czerni z zaokrąglonymi kartami i jednym akcentem („ciemny Heardle”).",
+      "Don't zastępować pająka ani znaków stanu glifami z fontu czy emoji."
+    ]
+  }
+}

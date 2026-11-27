@@ -1,0 +1,110 @@
+/* Szpakudle — świat „Vlepki”: czarna skrzynka oklejona naklejkami. */
+:root {
+  --ground: #0b0b0c;
+  --board: #121214;
+  --row: #1a1a1d;
+  --track: #26262b;
+  --line: #2a2a2f;
+  --ink: #f4f1f6;
+  --ink-2: #c9c3d1;
+  --ink-3: #9a93a3;
+  --pink: #ff1a8c;
+  --violet: #8b3dff;
+  --lilac: #b89cff;
+  --grey: #a9a3b1;
+  --edge: #f4f1f6; /* biały obrys naklejki */
+  --display: 'Big Shoulders Display', Impact, sans-serif;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html {
+  /* matowa czarna farba: szum fraktalny (feTurbulence) w dwóch skalach, ledwie widoczny, z różowym pyłem */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -1.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='370' height='370'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .1 0 0 0 0 .55 0 0 0 3 -2.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)' opacity='.35'/%3E%3C/svg%3E"),
+    var(--ground);
+  min-height: 100%;
+}
+body {
+  margin: 0; min-height: 100dvh; color: var(--ink);
+  font-family: Archivo, system-ui, sans-serif; font-size: 1rem; line-height: 1.4;
+  -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+}
+::selection { background: var(--pink); color: var(--ground); }
+input { caret-color: var(--pink); }
+:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+* { scrollbar-color: var(--track) transparent; scrollbar-width: thin; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+h1, h2, h3, p { margin: 0; }
+
+/* Tablica: matowy panel na czerni (tu naklejamy). */
+.board { position: relative; border-radius: 10px; border: 1px solid var(--line); padding: 14px; background: var(--board); }
+
+/* Naklejka: biały wycinany obrys + cień. Obrót daje klasa .tilt-*. */
+.sticker {
+  filter: drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)) drop-shadow(0 2px 0 var(--edge))
+    drop-shadow(0 -2px 0 var(--edge)) drop-shadow(0 6px 8px rgb(0 0 0 / .7));
+}
+.tilt-l { transform: rotate(-3deg); }
+.tilt-r { transform: rotate(2.5deg); }
+
+/* Przyciski: róż = akcja; ghost = obrys. */
+.btn {
+  height: 48px; padding: 0 18px; border-radius: 8px; border: 0; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap;
+  font-weight: 800; letter-spacing: .02em; background: var(--pink); color: var(--ground);
+}
+.btn:hover:not(:disabled) { background: #ff4ba3; }
+.btn:active:not(:disabled) { background: #e0007a; }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn.ghost:hover:not(:disabled) { background: rgb(244 241 246 / .08); }
+.btn:disabled { opacity: .5; }
+
+/* Okrągła różowa naklejka Play. */
+.play {
+  flex: none; width: 84px; height: 84px; border-radius: 50%; border: 0; background: var(--pink);
+  display: grid; place-items: center; transition: transform .2s var(--ease);
+  filter: drop-shadow(0 0 0 var(--edge)) drop-shadow(2.5px 0 0 var(--edge)) drop-shadow(-2.5px 0 0 var(--edge))
+    drop-shadow(0 2.5px 0 var(--edge)) drop-shadow(0 -2.5px 0 var(--edge)) drop-shadow(0 8px 10px rgb(0 0 0 / .7));
+}
+.play svg { fill: var(--ground); }
+.play:hover:not(:disabled) { transform: rotate(-4deg) scale(1.03); }
+.play:active:not(:disabled) { transform: scale(.95); }
+.play:disabled { filter: grayscale(1) opacity(.5); }
+
+/* Pieczątka-naklejka stanu: wersaliki Big Shoulders. */
+.stamp {
+  flex: none; padding: 3px 8px 1px; border-radius: 3px; font-family: var(--display); font-weight: 900;
+  font-size: .9375rem; letter-spacing: .04em; text-transform: uppercase; line-height: 1.2; color: var(--ground);
+}
+.num { font-variant-numeric: tabular-nums; }
+.avatar { border-radius: 50%; background: var(--track); object-fit: cover; flex: none; }
+
+/* Strony tekstowe (kontakt, regulamin, prywatność): czytelna kolumna na czerni. */
+.prose { width: min(100% - 24px, 720px); margin: 8px auto 0; }
+.prose h1 {
+  display: inline-block; font-family: var(--display); font-weight: 900; font-size: clamp(2.25rem, 8vw, 3.25rem); line-height: .95;
+  text-transform: uppercase; letter-spacing: .02em; background: var(--violet); padding: 6px 16px 0; transform: rotate(-2deg);
+  filter: drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)) drop-shadow(0 2px 0 var(--edge)) drop-shadow(0 -2px 0 var(--edge));
+}
+.prose .updated { margin-top: 18px; color: var(--ink-3); font-size: .875rem; }
+.prose h2 { font-family: var(--display); font-weight: 900; font-size: 1.5rem; text-transform: uppercase; letter-spacing: .02em; line-height: 1.05; margin: 36px 0 10px; }
+.prose p, .prose li { color: var(--ink-2); max-width: 68ch; line-height: 1.6; }
+.prose p + p { margin-top: 10px; }
+.prose ul, .prose ol { padding-left: 1.2em; margin: 8px 0 0; display: grid; gap: 6px; }
+.prose strong { color: var(--ink); }
+.prose a { color: var(--ink); text-decoration-color: var(--pink); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.prose a:hover { color: var(--pink); }
+.prose code { font-size: .875em; background: var(--row); padding: 1px 5px; border-radius: 3px; color: var(--ink); }
+
+/* Ruch-podpis: naklejka spada i osiada. */
+@keyframes slap {
+  0% { opacity: 0; transform: scale(1.5) rotate(-14deg); }
+  70% { opacity: 1; transform: scale(.96) rotate(var(--rot, -3deg)); }
+  100% { transform: scale(1) rotate(var(--rot, -3deg)); }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

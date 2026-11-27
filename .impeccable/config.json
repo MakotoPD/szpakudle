@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "app/app.vue"
+        ],
+        "createdAt": "2026-11-26T23:35:55.494Z",
+        "reason": "Claude: the inset 0 -7px 0 shadow gives the round candy play button its plastic depth (Y2K world), not a side tab on a card"
+      }
+    ]
+  }
+}
